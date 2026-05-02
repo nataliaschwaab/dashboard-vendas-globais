@@ -45,4 +45,4 @@ Os dados utilizados neste projeto são **fictícios**, criados exclusivamente pa
 ## 👩‍💻 Sobre
 
 Projeto desenvolvido como parte do meu portfólio na transição de carreira para a área de dados.  
-Conecte-se comigo no [LinkedIn](#) — substitua pelo seu link!
+Conecte-se comigo no [LinkedIn](#) 
